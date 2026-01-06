@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\API\\TETRIS R\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD89397C-F7FF-4D63-8B0A-25CA2D403D3F}|Ex5\\Ex5.vcxproj|C:\\Users\\M\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\API\\TETRIS R\\Ex5\\Tetris.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CD89397C-F7FF-4D63-8B0A-25CA2D403D3F}|Ex5\\Ex5.vcxproj|solutionrelative:Ex5\\Tetris.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tetris.cpp",
+              "DocumentMoniker": "C:\\Users\\M\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\API\\TETRIS R\\Ex5\\Tetris.cpp",
+              "RelativeDocumentMoniker": "Ex5\\Tetris.cpp",
+              "ToolTip": "C:\\Users\\M\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\API\\TETRIS R\\Ex5\\Tetris.cpp",
+              "RelativeToolTip": "Ex5\\Tetris.cpp",
+              "ViewState": "AgIAANQBAAAAAAAAAAAAALsCAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-23T07:59:45.451Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

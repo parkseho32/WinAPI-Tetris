@@ -1,0 +1,8 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Professional\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: 중간 디렉터리(x64\Debug\)에 다른 프로젝트(Ex5.vcxproj)에서 공유하는 파일이 포함되어 있습니다.  이로 인해 잘못된 정리 및 다시 빌드 동작이 수행될 수 있습니다.
+  Tetris.cpp
+C:\Users\M\Desktop\TETRIS\Ex5\Tetris.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': 매크로 재정의
+      C:\Users\M\Desktop\TETRIS\Ex5\Tetris.cpp(1,9):
+      이전에 명령줄에서 선언된 '_CRT_SECURE_NO_WARNINGS'
+  
+C:\Users\M\Desktop\TETRIS\Ex5\Tetris.cpp(316,12): warning C4244: 'return': 'WPARAM'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Ex5.vcxproj -> C:\Users\M\Desktop\TETRIS\x64\Debug\Tetris.exe
